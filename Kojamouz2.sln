@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11012.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kojamouz.Web", "Kojamouz.Web\Kojamouz.Web.csproj", "{E8A3581D-C740-4EC5-A3BD-D149D6CF9D59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kojamouz.Domain", "Kojamouz.Domain\Kojamouz.Domain.csproj", "{C8318081-A491-4F52-98C2-09810E7037FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kojamouz.UseCase", "Kojamouz.UseCase\Kojamouz.UseCase.csproj", "{C678A3B1-BC15-47BB-8306-85CF20F14A24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kojamouz.Infra", "Kojamouz.Infra\Kojamouz.Infra.csproj", "{BF2C6863-F30F-4756-8B89-2E662AA88610}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kojamouz2.AppHost", "Kojamouz2.AppHost\Kojamouz2.AppHost.csproj", "{710E2C46-8DB8-4A94-83E0-B8B91F984A76}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kojamouz2.ServiceDefaults", "Kojamouz2.ServiceDefaults\Kojamouz2.ServiceDefaults.csproj", "{95184282-264C-1597-476D-7C4578580F3C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8A3581D-C740-4EC5-A3BD-D149D6CF9D59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8A3581D-C740-4EC5-A3BD-D149D6CF9D59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8A3581D-C740-4EC5-A3BD-D149D6CF9D59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8A3581D-C740-4EC5-A3BD-D149D6CF9D59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8318081-A491-4F52-98C2-09810E7037FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8318081-A491-4F52-98C2-09810E7037FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8318081-A491-4F52-98C2-09810E7037FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8318081-A491-4F52-98C2-09810E7037FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C678A3B1-BC15-47BB-8306-85CF20F14A24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C678A3B1-BC15-47BB-8306-85CF20F14A24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C678A3B1-BC15-47BB-8306-85CF20F14A24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C678A3B1-BC15-47BB-8306-85CF20F14A24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF2C6863-F30F-4756-8B89-2E662AA88610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF2C6863-F30F-4756-8B89-2E662AA88610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF2C6863-F30F-4756-8B89-2E662AA88610}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF2C6863-F30F-4756-8B89-2E662AA88610}.Release|Any CPU.Build.0 = Release|Any CPU
+		{710E2C46-8DB8-4A94-83E0-B8B91F984A76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{710E2C46-8DB8-4A94-83E0-B8B91F984A76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{710E2C46-8DB8-4A94-83E0-B8B91F984A76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{710E2C46-8DB8-4A94-83E0-B8B91F984A76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95184282-264C-1597-476D-7C4578580F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95184282-264C-1597-476D-7C4578580F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95184282-264C-1597-476D-7C4578580F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95184282-264C-1597-476D-7C4578580F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DEBE6DF2-2915-4BE4-AAB4-2413CA0FC936}
+	EndGlobalSection
+EndGlobal

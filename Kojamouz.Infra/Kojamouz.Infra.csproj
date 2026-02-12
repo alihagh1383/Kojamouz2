@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MongoDB.Driver" Version="3.4.3" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageReference Include="Mime-Detective" Version="25.8.1" />
+		<PackageReference Include="Mime-Detective.Definitions.Exhaustive" Version="25.8.1" />
+		<PackageReference Include="MrX.Web" Version="2.1.6" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Kojamouz.Domain\Kojamouz.Domain.csproj" />
+	</ItemGroup>
+
+</Project>
